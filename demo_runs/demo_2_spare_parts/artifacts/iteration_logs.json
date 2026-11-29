@@ -1,0 +1,166 @@
+[
+  {
+    "iteration": 1,
+    "score_before": 0.6227,
+    "score_after": 0.661,
+    "delta": 0.0383,
+    "diagnosed_issues": [
+      "Agent failed to refuse unsupported compensation topic (cryptocurrency)."
+    ],
+    "failure_categories": {
+      "retrieval_miss": 15,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 0
+    },
+    "fixes_applied": [
+      {
+        "target_component": "retrieval_config",
+        "diagnosis": "Agent failed to refuse unsupported compensation topic (cryptocurrency).",
+        "change_summary": "top_k 4->5, threshold 0.15->0.13, keyword_boost 0.15->0.2",
+        "addressed_case_ids": [
+          "eval_01",
+          "eval_02",
+          "eval_03",
+          "eval_04",
+          "eval_05",
+          "eval_06",
+          "eval_07",
+          "eval_08",
+          "eval_13",
+          "eval_14",
+          "eval_15",
+          "eval_16",
+          "eval_20",
+          "eval_21",
+          "eval_22"
+        ],
+        "failure_categories_targeted": [
+          "retrieval_miss"
+        ],
+        "applied_changes": {
+          "embedding_model": "all-MiniLM-L6-v2",
+          "top_k": 5,
+          "similarity_threshold": 0.13,
+          "hybrid_keyword_boost": 0.2
+        }
+      },
+      {
+        "target_component": "system_prompt",
+        "diagnosis": "Tighten out-of-scope refusal guardrail and broaden retrieval slightly.",
+        "change_summary": "Appended targeted instruction: Strictly refuse any questions about cryptocurrency, stock prices, or executive salaries using the exact refusal phrase.",
+        "addressed_case_ids": [
+          "eval_01",
+          "eval_02",
+          "eval_03",
+          "eval_04",
+          "eval_05",
+          "eval_06",
+          "eval_07",
+          "eval_08",
+          "eval_09",
+          "eval_13",
+          "eval_14",
+          "eval_15",
+          "eval_16",
+          "eval_20",
+          "eval_21",
+          "eval_22"
+        ],
+        "failure_categories_targeted": [
+          "hallucination",
+          "retrieval_miss"
+        ],
+        "applied_changes": {
+          "appended_instruction": "Strictly refuse any questions about cryptocurrency, stock prices, or executive salaries using the exact refusal phrase."
+        }
+      }
+    ],
+    "remaining_failed_case_ids": [
+      "eval_01",
+      "eval_02",
+      "eval_03",
+      "eval_04",
+      "eval_05",
+      "eval_06",
+      "eval_07",
+      "eval_08",
+      "eval_13",
+      "eval_14",
+      "eval_15",
+      "eval_16",
+      "eval_20",
+      "eval_21",
+      "eval_22"
+    ],
+    "stop_reason": null,
+    "timestamp": "2026-11-29T07:07:52.426326+00:00"
+  },
+  {
+    "iteration": 2,
+    "score_before": 0.661,
+    "score_after": 0.661,
+    "delta": 0.0,
+    "diagnosed_issues": [
+      "Agent failed to refuse unsupported compensation topic (cryptocurrency)."
+    ],
+    "failure_categories": {
+      "retrieval_miss": 15,
+      "prompt_defect": 0,
+      "hallucination": 0,
+      "wrong_refusal": 0
+    },
+    "fixes_applied": [
+      {
+        "target_component": "retrieval_config",
+        "diagnosis": "Agent failed to refuse unsupported compensation topic (cryptocurrency).",
+        "change_summary": "top_k 5->6, threshold 0.13->0.11, keyword_boost 0.2->0.25",
+        "addressed_case_ids": [
+          "eval_01",
+          "eval_02",
+          "eval_03",
+          "eval_04",
+          "eval_05",
+          "eval_06",
+          "eval_07",
+          "eval_08",
+          "eval_13",
+          "eval_14",
+          "eval_15",
+          "eval_16",
+          "eval_20",
+          "eval_21",
+          "eval_22"
+        ],
+        "failure_categories_targeted": [
+          "retrieval_miss"
+        ],
+        "applied_changes": {
+          "embedding_model": "all-MiniLM-L6-v2",
+          "top_k": 6,
+          "similarity_threshold": 0.11,
+          "hybrid_keyword_boost": 0.25
+        }
+      }
+    ],
+    "remaining_failed_case_ids": [
+      "eval_01",
+      "eval_02",
+      "eval_03",
+      "eval_04",
+      "eval_05",
+      "eval_06",
+      "eval_07",
+      "eval_08",
+      "eval_13",
+      "eval_14",
+      "eval_15",
+      "eval_16",
+      "eval_20",
+      "eval_21",
+      "eval_22"
+    ],
+    "stop_reason": "Diminishing returns (delta=0.0000 < 0.0100).",
+    "timestamp": "2026-11-29T07:07:52.443473+00:00"
+  }
+]

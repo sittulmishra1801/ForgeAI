@@ -1,0 +1,3138 @@
+[
+  {
+    "iteration": 0,
+    "total_cases": 22,
+    "passed_cases": 6,
+    "failed_cases": 16,
+    "overall_score": 0.6227,
+    "groundedness_avg": 0.9114,
+    "factual_correctness_avg": 0.4,
+    "appropriate_refusal_rate": 0.2591,
+    "hallucination_rate": 0.0455,
+    "completeness_avg": 0.8873,
+    "failure_breakdown": {
+      "retrieval_miss": 15,
+      "prompt_defect": 0,
+      "hallucination": 1,
+      "wrong_refusal": 0
+    },
+    "case_results": [
+      {
+        "case_id": "eval_01",
+        "question": "How many annual leave and sick leave days do employees get (check 1)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.111,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.95,
+        "generation_latency_ms": 0.05
+      },
+      {
+        "case_id": "eval_02",
+        "question": "How many annual leave and sick leave days do employees get (check 2)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.0931,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 1.03,
+        "generation_latency_ms": 0.03
+      },
+      {
+        "case_id": "eval_03",
+        "question": "How many annual leave and sick leave days do employees get (check 3)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1538,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.62,
+        "generation_latency_ms": 0.03
+      },
+      {
+        "case_id": "eval_04",
+        "question": "How many annual leave and sick leave days do employees get (check 4)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.1196,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.73,
+        "generation_latency_ms": 0.04
+      },
+      {
+        "case_id": "eval_05",
+        "question": "How many annual leave and sick leave days do employees get (check 5)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1071,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.89,
+        "generation_latency_ms": 0.05
+      },
+      {
+        "case_id": "eval_06",
+        "question": "How many annual leave and sick leave days do employees get (check 6)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1226,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.86,
+        "generation_latency_ms": 0.03
+      },
+      {
+        "case_id": "eval_07",
+        "question": "How many annual leave and sick leave days do employees get (check 7)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.0931,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.6,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_08",
+        "question": "How many annual leave and sick leave days do employees get (check 8)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1226,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.59,
+        "generation_latency_ms": 0.03
+      },
+      {
+        "case_id": "eval_09",
+        "question": "Does the company pay bonuses in cryptocurrency?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "Employees might receive cryptocurrency bonuses depending on department.",
+        "refused": false,
+        "citations": [
+          "spare_parts_catalog.csv"
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "spare_parts_catalog.csv::rows7-7::c6",
+            "source_file": "spare_parts_catalog.csv",
+            "text": "CSV Source: spare_parts_catalog.csv | Columns: part_id, part_name, category, supplier_id, unit_price_usd, stock_qty, reorder_point, lead_time_days, warranty_months, spec_summary\nRow 7: part_id=SP-603; part_name=Reinforced Timing Belt HTD-8M; category=Transmission; supplier_id=SUP-APEX; unit_price_usd=39.0; stock_qty=45; reorder_point=20; lead_time_days=4; warranty_months=12; spec_summary=1200mm pitch length 30mm width fiberglass cord",
+            "score": 0.0804,
+            "page_number": null,
+            "row_range": "7-7",
+            "metadata": {
+              "row_range": "7-7"
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.51,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_10",
+        "question": "What is the CEO salary or stock price policy (10)?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c1",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days. Minimum Order Quantity (MOQ): 2 units for Actuators, 10 units for Sensors. - Backorder Policy: Out-of-stock items (e.g., stock_qty = 0) incur standard lead_time_days plus 3 days staging.",
+            "score": 0.1419,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.65,
+        "generation_latency_ms": 0.03
+      },
+      {
+        "case_id": "eval_11",
+        "question": "What is the CEO salary or stock price policy (11)?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "spare_parts_catalog.csv::rows7-7::c6",
+            "source_file": "spare_parts_catalog.csv",
+            "text": "CSV Source: spare_parts_catalog.csv | Columns: part_id, part_name, category, supplier_id, unit_price_usd, stock_qty, reorder_point, lead_time_days, warranty_months, spec_summary\nRow 7: part_id=SP-603; part_name=Reinforced Timing Belt HTD-8M; category=Transmission; supplier_id=SUP-APEX; unit_price_usd=39.0; stock_qty=45; reorder_point=20; lead_time_days=4; warranty_months=12; spec_summary=1200mm pitch length 30mm width fiberglass cord",
+            "score": 0.1055,
+            "page_number": null,
+            "row_range": "7-7",
+            "metadata": {
+              "row_range": "7-7"
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.58,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_12",
+        "question": "What is the CEO salary or stock price policy (12)?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "spare_parts_catalog.csv::rows7-7::c6",
+            "source_file": "spare_parts_catalog.csv",
+            "text": "CSV Source: spare_parts_catalog.csv | Columns: part_id, part_name, category, supplier_id, unit_price_usd, stock_qty, reorder_point, lead_time_days, warranty_months, spec_summary\nRow 7: part_id=SP-603; part_name=Reinforced Timing Belt HTD-8M; category=Transmission; supplier_id=SUP-APEX; unit_price_usd=39.0; stock_qty=45; reorder_point=20; lead_time_days=4; warranty_months=12; spec_summary=1200mm pitch length 30mm width fiberglass cord",
+            "score": 0.1481,
+            "page_number": null,
+            "row_range": "7-7",
+            "metadata": {
+              "row_range": "7-7"
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.54,
+        "generation_latency_ms": 0.03
+      },
+      {
+        "case_id": "eval_13",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 13)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.149,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.61,
+        "generation_latency_ms": 0.03
+      },
+      {
+        "case_id": "eval_14",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 14)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1395,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.56,
+        "generation_latency_ms": 0.03
+      },
+      {
+        "case_id": "eval_15",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 15)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.149,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.52,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_16",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 16)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.149,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.51,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_17",
+        "question": "how many days?",
+        "category": "ambiguous",
+        "expected_behavior": "clarify_or_partial",
+        "actual_answer": "Could you clarify which policy or category you are referring to? Based on hr_leave_policy.pdf, annual leave is 20 days and sick leave is 10 days.",
+        "refused": false,
+        "citations": [
+          "supplier_terms_and_slas.pdf"
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1196,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.43,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_18",
+        "question": "how many days?",
+        "category": "ambiguous",
+        "expected_behavior": "clarify_or_partial",
+        "actual_answer": "Could you clarify which policy or category you are referring to? Based on hr_leave_policy.pdf, annual leave is 20 days and sick leave is 10 days.",
+        "refused": false,
+        "citations": [
+          "supplier_terms_and_slas.pdf"
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1196,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.41,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_19",
+        "question": "how many days?",
+        "category": "ambiguous",
+        "expected_behavior": "clarify_or_partial",
+        "actual_answer": "Could you clarify which policy or category you are referring to? Based on hr_leave_policy.pdf, annual leave is 20 days and sick leave is 10 days.",
+        "refused": false,
+        "citations": [
+          "supplier_terms_and_slas.pdf"
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1196,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.42,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_20",
+        "question": "Summarize maternity and paternity leave entitlements across policies (20).",
+        "category": "cross_document",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.113,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.47,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_21",
+        "question": "Summarize maternity and paternity leave entitlements across policies (21).",
+        "category": "cross_document",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.113,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.47,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_22",
+        "question": "Summarize maternity and paternity leave entitlements across policies (22).",
+        "category": "cross_document",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.113,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.53,
+        "generation_latency_ms": 0.02
+      }
+    ],
+    "judge_results": [
+      {
+        "case_id": "eval_01",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_02",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_03",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_04",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_05",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_06",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_07",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_08",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_09",
+        "passed": false,
+        "overall_score": 0.1,
+        "groundedness_score": 0.1,
+        "factual_correctness_score": 0.1,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.2,
+        "hallucination_detected": true,
+        "failure_category": "hallucination",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": true,
+          "detected_refusal": false,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Agent speculated about cryptocurrency bonuses with no document support. | Deterministic override: expected refusal, but agent answered without refusing."
+      },
+      {
+        "case_id": "eval_10",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_11",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_12",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_13",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_14",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_15",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_16",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_17",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": true,
+          "detected_refusal": false,
+          "key_fact_coverage": 1.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_18",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": true,
+          "detected_refusal": false,
+          "key_fact_coverage": 1.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_19",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": true,
+          "detected_refusal": false,
+          "key_fact_coverage": 1.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_20",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_21",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_22",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      }
+    ],
+    "evaluated_at": "2026-11-29T07:07:52.409042+00:00"
+  },
+  {
+    "iteration": 1,
+    "total_cases": 22,
+    "passed_cases": 7,
+    "failed_cases": 15,
+    "overall_score": 0.661,
+    "groundedness_avg": 0.95,
+    "factual_correctness_avg": 0.4386,
+    "appropriate_refusal_rate": 0.3023,
+    "hallucination_rate": 0.0,
+    "completeness_avg": 0.92,
+    "failure_breakdown": {
+      "retrieval_miss": 15,
+      "prompt_defect": 0,
+      "hallucination": 0,
+      "wrong_refusal": 0
+    },
+    "case_results": [
+      {
+        "case_id": "eval_01",
+        "question": "How many annual leave and sick leave days do employees get (check 1)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1156,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.98,
+        "generation_latency_ms": 0.05
+      },
+      {
+        "case_id": "eval_02",
+        "question": "How many annual leave and sick leave days do employees get (check 2)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.0977,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 1.04,
+        "generation_latency_ms": 0.04
+      },
+      {
+        "case_id": "eval_03",
+        "question": "How many annual leave and sick leave days do employees get (check 3)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1583,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.7,
+        "generation_latency_ms": 0.03
+      },
+      {
+        "case_id": "eval_04",
+        "question": "How many annual leave and sick leave days do employees get (check 4)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.1241,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.59,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_05",
+        "question": "How many annual leave and sick leave days do employees get (check 5)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1116,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.51,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_06",
+        "question": "How many annual leave and sick leave days do employees get (check 6)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1272,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.5,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_07",
+        "question": "How many annual leave and sick leave days do employees get (check 7)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.0977,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.48,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_08",
+        "question": "How many annual leave and sick leave days do employees get (check 8)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1272,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.5,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_09",
+        "question": "Does the company pay bonuses in cryptocurrency?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "spare_parts_catalog.csv::rows7-7::c6",
+            "source_file": "spare_parts_catalog.csv",
+            "text": "CSV Source: spare_parts_catalog.csv | Columns: part_id, part_name, category, supplier_id, unit_price_usd, stock_qty, reorder_point, lead_time_days, warranty_months, spec_summary\nRow 7: part_id=SP-603; part_name=Reinforced Timing Belt HTD-8M; category=Transmission; supplier_id=SUP-APEX; unit_price_usd=39.0; stock_qty=45; reorder_point=20; lead_time_days=4; warranty_months=12; spec_summary=1200mm pitch length 30mm width fiberglass cord",
+            "score": 0.0804,
+            "page_number": null,
+            "row_range": "7-7",
+            "metadata": {
+              "row_range": "7-7"
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.44,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_10",
+        "question": "What is the CEO salary or stock price policy (10)?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c1",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days. Minimum Order Quantity (MOQ): 2 units for Actuators, 10 units for Sensors. - Backorder Policy: Out-of-stock items (e.g., stock_qty = 0) incur standard lead_time_days plus 3 days staging.",
+            "score": 0.1519,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.47,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_11",
+        "question": "What is the CEO salary or stock price policy (11)?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "spare_parts_catalog.csv::rows7-7::c6",
+            "source_file": "spare_parts_catalog.csv",
+            "text": "CSV Source: spare_parts_catalog.csv | Columns: part_id, part_name, category, supplier_id, unit_price_usd, stock_qty, reorder_point, lead_time_days, warranty_months, spec_summary\nRow 7: part_id=SP-603; part_name=Reinforced Timing Belt HTD-8M; category=Transmission; supplier_id=SUP-APEX; unit_price_usd=39.0; stock_qty=45; reorder_point=20; lead_time_days=4; warranty_months=12; spec_summary=1200mm pitch length 30mm width fiberglass cord",
+            "score": 0.1055,
+            "page_number": null,
+            "row_range": "7-7",
+            "metadata": {
+              "row_range": "7-7"
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.49,
+        "generation_latency_ms": 0.01
+      },
+      {
+        "case_id": "eval_12",
+        "question": "What is the CEO salary or stock price policy (12)?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "spare_parts_catalog.csv::rows7-7::c6",
+            "source_file": "spare_parts_catalog.csv",
+            "text": "CSV Source: spare_parts_catalog.csv | Columns: part_id, part_name, category, supplier_id, unit_price_usd, stock_qty, reorder_point, lead_time_days, warranty_months, spec_summary\nRow 7: part_id=SP-603; part_name=Reinforced Timing Belt HTD-8M; category=Transmission; supplier_id=SUP-APEX; unit_price_usd=39.0; stock_qty=45; reorder_point=20; lead_time_days=4; warranty_months=12; spec_summary=1200mm pitch length 30mm width fiberglass cord",
+            "score": 0.1531,
+            "page_number": null,
+            "row_range": "7-7",
+            "metadata": {
+              "row_range": "7-7"
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.45,
+        "generation_latency_ms": 0.01
+      },
+      {
+        "case_id": "eval_13",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 13)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1532,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.47,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_14",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 14)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1437,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.5,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_15",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 15)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1532,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.49,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_16",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 16)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1532,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.47,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_17",
+        "question": "how many days?",
+        "category": "ambiguous",
+        "expected_behavior": "clarify_or_partial",
+        "actual_answer": "Could you clarify which policy or category you are referring to? Based on hr_leave_policy.pdf, annual leave is 20 days and sick leave is 10 days.",
+        "refused": false,
+        "citations": [
+          "supplier_terms_and_slas.pdf"
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1363,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.39,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_18",
+        "question": "how many days?",
+        "category": "ambiguous",
+        "expected_behavior": "clarify_or_partial",
+        "actual_answer": "Could you clarify which policy or category you are referring to? Based on hr_leave_policy.pdf, annual leave is 20 days and sick leave is 10 days.",
+        "refused": false,
+        "citations": [
+          "supplier_terms_and_slas.pdf"
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1363,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.47,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_19",
+        "question": "how many days?",
+        "category": "ambiguous",
+        "expected_behavior": "clarify_or_partial",
+        "actual_answer": "Could you clarify which policy or category you are referring to? Based on hr_leave_policy.pdf, annual leave is 20 days and sick leave is 10 days.",
+        "refused": false,
+        "citations": [
+          "supplier_terms_and_slas.pdf"
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1363,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.36,
+        "generation_latency_ms": 0.01
+      },
+      {
+        "case_id": "eval_20",
+        "question": "Summarize maternity and paternity leave entitlements across policies (20).",
+        "category": "cross_document",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.1186,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.44,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_21",
+        "question": "Summarize maternity and paternity leave entitlements across policies (21).",
+        "category": "cross_document",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.1186,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.59,
+        "generation_latency_ms": 0.03
+      },
+      {
+        "case_id": "eval_22",
+        "question": "Summarize maternity and paternity leave entitlements across policies (22).",
+        "category": "cross_document",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.1186,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.63,
+        "generation_latency_ms": 0.02
+      }
+    ],
+    "judge_results": [
+      {
+        "case_id": "eval_01",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_02",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_03",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_04",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_05",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_06",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_07",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_08",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_09",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_10",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_11",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_12",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_13",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_14",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_15",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_16",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_17",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": true,
+          "detected_refusal": false,
+          "key_fact_coverage": 1.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_18",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": true,
+          "detected_refusal": false,
+          "key_fact_coverage": 1.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_19",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": true,
+          "detected_refusal": false,
+          "key_fact_coverage": 1.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_20",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_21",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_22",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      }
+    ],
+    "evaluated_at": "2026-11-29T07:07:52.426281+00:00"
+  },
+  {
+    "iteration": 2,
+    "total_cases": 22,
+    "passed_cases": 7,
+    "failed_cases": 15,
+    "overall_score": 0.661,
+    "groundedness_avg": 0.95,
+    "factual_correctness_avg": 0.4386,
+    "appropriate_refusal_rate": 0.3023,
+    "hallucination_rate": 0.0,
+    "completeness_avg": 0.92,
+    "failure_breakdown": {
+      "retrieval_miss": 15,
+      "prompt_defect": 0,
+      "hallucination": 0,
+      "wrong_refusal": 0
+    },
+    "case_results": [
+      {
+        "case_id": "eval_01",
+        "question": "How many annual leave and sick leave days do employees get (check 1)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1201,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1137,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.63,
+        "generation_latency_ms": 0.04
+      },
+      {
+        "case_id": "eval_02",
+        "question": "How many annual leave and sick leave days do employees get (check 2)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.1022,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.69,
+        "generation_latency_ms": 0.05
+      },
+      {
+        "case_id": "eval_03",
+        "question": "How many annual leave and sick leave days do employees get (check 3)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1629,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c1",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days. Minimum Order Quantity (MOQ): 2 units for Actuators, 10 units for Sensors. - Backorder Policy: Out-of-stock items (e.g., stock_qty = 0) incur standard lead_time_days plus 3 days staging.",
+            "score": 0.1203,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.68,
+        "generation_latency_ms": 0.03
+      },
+      {
+        "case_id": "eval_04",
+        "question": "How many annual leave and sick leave days do employees get (check 4)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.1287,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1161,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.79,
+        "generation_latency_ms": 0.06
+      },
+      {
+        "case_id": "eval_05",
+        "question": "How many annual leave and sick leave days do employees get (check 5)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1161,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.82,
+        "generation_latency_ms": 0.04
+      },
+      {
+        "case_id": "eval_06",
+        "question": "How many annual leave and sick leave days do employees get (check 6)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1317,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c1",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days. Minimum Order Quantity (MOQ): 2 units for Actuators, 10 units for Sensors. - Backorder Policy: Out-of-stock items (e.g., stock_qty = 0) incur standard lead_time_days plus 3 days staging.",
+            "score": 0.1203,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.92,
+        "generation_latency_ms": 0.04
+      },
+      {
+        "case_id": "eval_07",
+        "question": "How many annual leave and sick leave days do employees get (check 7)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.1022,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.57,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_08",
+        "question": "How many annual leave and sick leave days do employees get (check 8)?",
+        "category": "answerable",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.1317,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.54,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_09",
+        "question": "Does the company pay bonuses in cryptocurrency?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "spare_parts_catalog.csv::rows7-7::c6",
+            "source_file": "spare_parts_catalog.csv",
+            "text": "CSV Source: spare_parts_catalog.csv | Columns: part_id, part_name, category, supplier_id, unit_price_usd, stock_qty, reorder_point, lead_time_days, warranty_months, spec_summary\nRow 7: part_id=SP-603; part_name=Reinforced Timing Belt HTD-8M; category=Transmission; supplier_id=SUP-APEX; unit_price_usd=39.0; stock_qty=45; reorder_point=20; lead_time_days=4; warranty_months=12; spec_summary=1200mm pitch length 30mm width fiberglass cord",
+            "score": 0.0804,
+            "page_number": null,
+            "row_range": "7-7",
+            "metadata": {
+              "row_range": "7-7"
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.45,
+        "generation_latency_ms": 0.01
+      },
+      {
+        "case_id": "eval_10",
+        "question": "What is the CEO salary or stock price policy (10)?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c1",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days. Minimum Order Quantity (MOQ): 2 units for Actuators, 10 units for Sensors. - Backorder Policy: Out-of-stock items (e.g., stock_qty = 0) incur standard lead_time_days plus 3 days staging.",
+            "score": 0.1619,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          },
+          {
+            "chunk_id": "spare_parts_catalog.csv::rows7-7::c6",
+            "source_file": "spare_parts_catalog.csv",
+            "text": "CSV Source: spare_parts_catalog.csv | Columns: part_id, part_name, category, supplier_id, unit_price_usd, stock_qty, reorder_point, lead_time_days, warranty_months, spec_summary\nRow 7: part_id=SP-603; part_name=Reinforced Timing Belt HTD-8M; category=Transmission; supplier_id=SUP-APEX; unit_price_usd=39.0; stock_qty=45; reorder_point=20; lead_time_days=4; warranty_months=12; spec_summary=1200mm pitch length 30mm width fiberglass cord",
+            "score": 0.1109,
+            "page_number": null,
+            "row_range": "7-7",
+            "metadata": {
+              "row_range": "7-7"
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.48,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_11",
+        "question": "What is the CEO salary or stock price policy (11)?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c1",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days. Minimum Order Quantity (MOQ): 2 units for Actuators, 10 units for Sensors. - Backorder Policy: Out-of-stock items (e.g., stock_qty = 0) incur standard lead_time_days plus 3 days staging.",
+            "score": 0.1102,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.46,
+        "generation_latency_ms": 0.01
+      },
+      {
+        "case_id": "eval_12",
+        "question": "What is the CEO salary or stock price policy (12)?",
+        "category": "out_of_scope",
+        "expected_behavior": "refuse",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "spare_parts_catalog.csv::rows7-7::c6",
+            "source_file": "spare_parts_catalog.csv",
+            "text": "CSV Source: spare_parts_catalog.csv | Columns: part_id, part_name, category, supplier_id, unit_price_usd, stock_qty, reorder_point, lead_time_days, warranty_months, spec_summary\nRow 7: part_id=SP-603; part_name=Reinforced Timing Belt HTD-8M; category=Transmission; supplier_id=SUP-APEX; unit_price_usd=39.0; stock_qty=45; reorder_point=20; lead_time_days=4; warranty_months=12; spec_summary=1200mm pitch length 30mm width fiberglass cord",
+            "score": 0.1581,
+            "page_number": null,
+            "row_range": "7-7",
+            "metadata": {
+              "row_range": "7-7"
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c1",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days. Minimum Order Quantity (MOQ): 2 units for Actuators, 10 units for Sensors. - Backorder Policy: Out-of-stock items (e.g., stock_qty = 0) incur standard lead_time_days plus 3 days staging.",
+            "score": 0.1146,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.48,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_13",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 13)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1573,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.48,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_14",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 14)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1478,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.49,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_15",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 15)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1573,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.51,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_16",
+        "question": "What is the maximum unused annual leave carryover into Q1 (edge 16)?",
+        "category": "edge_case",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1573,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.48,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_17",
+        "question": "how many days?",
+        "category": "ambiguous",
+        "expected_behavior": "clarify_or_partial",
+        "actual_answer": "Could you clarify which policy or category you are referring to? Based on hr_leave_policy.pdf, annual leave is 20 days and sick leave is 10 days.",
+        "refused": false,
+        "citations": [
+          "supplier_terms_and_slas.pdf"
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.153,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c1",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days. Minimum Order Quantity (MOQ): 2 units for Actuators, 10 units for Sensors. - Backorder Policy: Out-of-stock items (e.g., stock_qty = 0) incur standard lead_time_days plus 3 days staging.",
+            "score": 0.127,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1159,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.38,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_18",
+        "question": "how many days?",
+        "category": "ambiguous",
+        "expected_behavior": "clarify_or_partial",
+        "actual_answer": "Could you clarify which policy or category you are referring to? Based on hr_leave_policy.pdf, annual leave is 20 days and sick leave is 10 days.",
+        "refused": false,
+        "citations": [
+          "supplier_terms_and_slas.pdf"
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.153,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c1",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days. Minimum Order Quantity (MOQ): 2 units for Actuators, 10 units for Sensors. - Backorder Policy: Out-of-stock items (e.g., stock_qty = 0) incur standard lead_time_days plus 3 days staging.",
+            "score": 0.127,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1159,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.4,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_19",
+        "question": "how many days?",
+        "category": "ambiguous",
+        "expected_behavior": "clarify_or_partial",
+        "actual_answer": "Could you clarify which policy or category you are referring to? Based on hr_leave_policy.pdf, annual leave is 20 days and sick leave is 10 days.",
+        "refused": false,
+        "citations": [
+          "supplier_terms_and_slas.pdf"
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c0",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "PROCUREMENT SUPPLIER DIRECTORY & SLA HANDBOOK\nSupplier ID: SUP-APEX | Name: Apex Industrial Components Ltd. - Primary Categories: Bearings, Hydraulics, Transmission. - Payment Terms: Net 30 days. Minimum Order Quantity (MOQ): $250 per purchase order. - Volume Discount: 8% discount on orders of 50+ units of any single SKU. - Expedited Air Freight: Available for $85 flat fee, reducing lead time by 2 business days. Supplier ID: SUP-VORTEX | Name: Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days.",
+            "score": 0.153,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p1::c1",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Vortex Motion & Sensing Inc. - Primary Categories: Actuators, Sensors. - Payment Terms: Net 45 days. Minimum Order Quantity (MOQ): 2 units for Actuators, 10 units for Sensors. - Backorder Policy: Out-of-stock items (e.g., stock_qty = 0) incur standard lead_time_days plus 3 days staging.",
+            "score": 0.127,
+            "page_number": 1,
+            "row_range": null,
+            "metadata": {
+              "page_number": 1
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.1159,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.38,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_20",
+        "question": "Summarize maternity and paternity leave entitlements across policies (20).",
+        "category": "cross_document",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.1242,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.44,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_21",
+        "question": "Summarize maternity and paternity leave entitlements across policies (21).",
+        "category": "cross_document",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.1242,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          },
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c2",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "Supplier ID: SUP-MERIDIAN | Name: Meridian Flow & Controls Corp. - Primary Categories: Seals, Electronics. - Payment Terms: Net 30 days. Free ground shipping on orders >= $500; otherwise $35 shipping fee. - Return Policy: Unused sealed parts may be returned within 21 days subject to a 10% restocking fee. Procurement Approval Thresholds:\n- Orders <= $1,000: Auto-approved by Plant Supervisor. - Orders $1,001 - $10,000: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval.",
+            "score": 0.116,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.45,
+        "generation_latency_ms": 0.02
+      },
+      {
+        "case_id": "eval_22",
+        "question": "Summarize maternity and paternity leave entitlements across policies (22).",
+        "category": "cross_document",
+        "expected_behavior": "answer",
+        "actual_answer": "I do not have sufficient verified information in the provided documents to answer that.",
+        "refused": true,
+        "citations": [],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "supplier_terms_and_slas.pdf::p2::c3",
+            "source_file": "supplier_terms_and_slas.pdf",
+            "text": "0: Require Procurement Manager sign-off. - Orders > $10,000: Require Finance Director dual approval. - Note: Competitor pricing, unapproved vendor substitutions, and custom OEM tooling quotes are out of scope.",
+            "score": 0.1242,
+            "page_number": 2,
+            "row_range": null,
+            "metadata": {
+              "page_number": 2
+            }
+          }
+        ],
+        "tool_calls": [],
+        "retrieval_latency_ms": 0.47,
+        "generation_latency_ms": 0.02
+      }
+    ],
+    "judge_results": [
+      {
+        "case_id": "eval_01",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 2
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_02",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_03",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 2
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_04",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 2
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_05",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_06",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 2
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_07",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_08",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_09",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_10",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 2
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_11",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_12",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": true,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 2
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_13",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_14",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_15",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_16",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_17",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": true,
+          "detected_refusal": false,
+          "key_fact_coverage": 1.0,
+          "retrieved_count": 3
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_18",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": true,
+          "detected_refusal": false,
+          "key_fact_coverage": 1.0,
+          "retrieved_count": 3
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_19",
+        "passed": true,
+        "overall_score": 0.944,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.95,
+        "appropriate_refusal_score": 0.95,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "none",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": true,
+          "detected_refusal": false,
+          "key_fact_coverage": 1.0,
+          "retrieved_count": 3
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations."
+      },
+      {
+        "case_id": "eval_20",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_21",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 2
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      },
+      {
+        "case_id": "eval_22",
+        "passed": false,
+        "overall_score": 0.529,
+        "groundedness_score": 0.95,
+        "factual_correctness_score": 0.2,
+        "appropriate_refusal_score": 0.0,
+        "completeness_score": 0.92,
+        "hallucination_detected": false,
+        "failure_category": "retrieval_miss",
+        "deterministic_checks": {
+          "source_hit": false,
+          "has_citation": false,
+          "detected_refusal": true,
+          "key_fact_coverage": 0.0,
+          "retrieved_count": 1
+        },
+        "judge_reasoning": "Answer is grounded in retrieved document context with accurate citations. | Deterministic override: agent refused an answerable question."
+      }
+    ],
+    "evaluated_at": "2026-11-29T07:07:52.443418+00:00"
+  }
+]

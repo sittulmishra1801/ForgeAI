@@ -1,0 +1,8 @@
+part_id,part_name,category,supplier_id,unit_price_usd,stock_qty,reorder_point,lead_time_days,warranty_months,spec_summary
+SP-101,Precision Ball Bearing 6205-2RS,Bearings,SUP-APEX,24.50,140,40,5,24,25x52x15mm sealed chrome steel rated to 12000 RPM
+SP-104,High-Pressure Hydraulic Valve HV-200,Hydraulics,SUP-APEX,145.00,18,15,7,18,Max 350 bar operating pressure 3/4-inch NPT port
+SP-208,Brushless Servo Motor 750W,Actuators,SUP-VORTEX,420.00,6,10,14,36,48V DC 2.4 Nm torque with incremental 2500 PPR encoder
+SP-312,PTFE Chemical Gasket Kit,Seals,SUP-MERIDIAN,18.75,260,50,3,12,Temp range -60C to +260C chemical resistant pack of 10
+SP-415,Industrial Proximity Sensor M18,Sensors,SUP-VORTEX,64.00,0,20,10,24,Inductive PNP NO 8mm sensing distance IP67 rated
+SP-520,Variable Frequency Drive 3.7kW,Electronics,SUP-MERIDIAN,510.00,9,5,12,24,3-phase 380-480V input Modbus RTU built-in
+SP-603,Reinforced Timing Belt HTD-8M,Transmission,SUP-APEX,39.00,45,20,4,12,1200mm pitch length 30mm width fiberglass cord

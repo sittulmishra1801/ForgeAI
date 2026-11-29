@@ -1,0 +1,53 @@
+{
+  "agent_id": "agt_eee54d09c2",
+  "agent_name": "HR Policy Assistant",
+  "version": 1,
+  "description": "Grounded HR Policy Assistant answering employee policy questions.",
+  "system_prompt": "Answer strictly from documents, cite [filename], and refuse unsupported topics.\n\n[Targeted Refinement]\n- Strictly refuse any questions about cryptocurrency, stock prices, or executive salaries using the exact refusal phrase.",
+  "chunking": {
+    "chunk_size": 600,
+    "chunk_overlap": 100,
+    "strategy": "sentence_and_row_aware"
+  },
+  "retrieval": {
+    "embedding_model": "all-MiniLM-L6-v2",
+    "top_k": 6,
+    "similarity_threshold": 0.11,
+    "hybrid_keyword_boost": 0.25
+  },
+  "selected_tools": [
+    {
+      "tool_name": "csv_lookup",
+      "selected": false,
+      "rationale": "Not selected because no CSV documents were provided."
+    },
+    {
+      "tool_name": "calculator",
+      "selected": true,
+      "rationale": "Needed for leave balance and cost calculations."
+    },
+    {
+      "tool_name": "current_date",
+      "selected": true,
+      "rationale": "Needed for policy effective-date queries."
+    },
+    {
+      "tool_name": "public_http_api",
+      "selected": false,
+      "rationale": "Not selected because requirements do not call for external live HTTP lookups."
+    }
+  ],
+  "output_contract": {
+    "citation_required": true,
+    "refusal_phrase": "I do not have sufficient verified information in the provided documents to answer that.",
+    "response_format": "markdown_with_citations",
+    "max_response_words": 250,
+    "must_acknowledge_uncertainty": true
+  },
+  "model_config_spec": {
+    "model_name": "gemini-3.7-flash",
+    "temperature": 0.1,
+    "max_output_tokens": 1024
+  },
+  "created_at": "2026-11-29T07:07:52.014065+00:00"
+}

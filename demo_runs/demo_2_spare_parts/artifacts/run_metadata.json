@@ -1,0 +1,17 @@
+{
+  "execution_mode": "offline_mock",
+  "score_interpretation": "Mock-only plumbing check; scores do not measure live Gemini quality.",
+  "project_id": "prj_d611d90489",
+  "agent_name": "Spare Parts Procurement Assistant",
+  "artifacts": [
+    "agent_definition.json",
+    "evaluation_dataset.json",
+    "final_report.json",
+    "final_report.md",
+    "grounding_report.json",
+    "iteration_logs.json",
+    "requirements.json",
+    "scorecards.json"
+  ],
+  "mock_fixture_caveat": "The offline MockLLMClient includes HR-oriented canned test fixtures. Spare-parts mock artifacts verify pipeline execution only and are not procurement quality evaluation."
+}

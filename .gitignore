@@ -1,0 +1,30 @@
+# Environments & Secrets
+.env
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local runtime data (keep demo_runs artifacts committed!)
+data/uploads/
+data/processed/
+data/*.db
+data/*.db-journal
+*.faiss
+*.pkl
+logs/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

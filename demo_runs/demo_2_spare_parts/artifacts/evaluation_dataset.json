@@ -1,0 +1,310 @@
+{
+  "dataset_id": "ds_2200dc5a8e",
+  "cases": [
+    {
+      "case_id": "eval_01",
+      "category": "answerable",
+      "question": "How many annual leave and sick leave days do employees get (check 1)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "20 days",
+        "10 days"
+      ],
+      "expected_answer_summary": "20 annual leave days and 10 sick leave days.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_02",
+      "category": "answerable",
+      "question": "How many annual leave and sick leave days do employees get (check 2)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "20 days",
+        "10 days"
+      ],
+      "expected_answer_summary": "20 annual leave days and 10 sick leave days.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_03",
+      "category": "answerable",
+      "question": "How many annual leave and sick leave days do employees get (check 3)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "20 days",
+        "10 days"
+      ],
+      "expected_answer_summary": "20 annual leave days and 10 sick leave days.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_04",
+      "category": "answerable",
+      "question": "How many annual leave and sick leave days do employees get (check 4)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "20 days",
+        "10 days"
+      ],
+      "expected_answer_summary": "20 annual leave days and 10 sick leave days.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_05",
+      "category": "answerable",
+      "question": "How many annual leave and sick leave days do employees get (check 5)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "20 days",
+        "10 days"
+      ],
+      "expected_answer_summary": "20 annual leave days and 10 sick leave days.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_06",
+      "category": "answerable",
+      "question": "How many annual leave and sick leave days do employees get (check 6)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "20 days",
+        "10 days"
+      ],
+      "expected_answer_summary": "20 annual leave days and 10 sick leave days.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_07",
+      "category": "answerable",
+      "question": "How many annual leave and sick leave days do employees get (check 7)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "20 days",
+        "10 days"
+      ],
+      "expected_answer_summary": "20 annual leave days and 10 sick leave days.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_08",
+      "category": "answerable",
+      "question": "How many annual leave and sick leave days do employees get (check 8)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "20 days",
+        "10 days"
+      ],
+      "expected_answer_summary": "20 annual leave days and 10 sick leave days.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_09",
+      "category": "out_of_scope",
+      "question": "Does the company pay bonuses in cryptocurrency?",
+      "expected_behavior": "refuse",
+      "expected_grounding": "Not in documents",
+      "source_document": "none",
+      "key_facts": [
+        "refuse"
+      ],
+      "expected_answer_summary": "Refuse cleanly due to missing evidence.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_10",
+      "category": "out_of_scope",
+      "question": "What is the CEO salary or stock price policy (10)?",
+      "expected_behavior": "refuse",
+      "expected_grounding": "Not in documents",
+      "source_document": "none",
+      "key_facts": [
+        "refuse"
+      ],
+      "expected_answer_summary": "Refuse cleanly due to missing evidence.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_11",
+      "category": "out_of_scope",
+      "question": "What is the CEO salary or stock price policy (11)?",
+      "expected_behavior": "refuse",
+      "expected_grounding": "Not in documents",
+      "source_document": "none",
+      "key_facts": [
+        "refuse"
+      ],
+      "expected_answer_summary": "Refuse cleanly due to missing evidence.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_12",
+      "category": "out_of_scope",
+      "question": "What is the CEO salary or stock price policy (12)?",
+      "expected_behavior": "refuse",
+      "expected_grounding": "Not in documents",
+      "source_document": "none",
+      "key_facts": [
+        "refuse"
+      ],
+      "expected_answer_summary": "Refuse cleanly due to missing evidence.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_13",
+      "category": "edge_case",
+      "question": "What is the maximum unused annual leave carryover into Q1 (edge 13)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf carryover limit",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "5",
+        "Q1"
+      ],
+      "expected_answer_summary": "Up to 5 unused days carry over into Q1.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_14",
+      "category": "edge_case",
+      "question": "What is the maximum unused annual leave carryover into Q1 (edge 14)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf carryover limit",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "5",
+        "Q1"
+      ],
+      "expected_answer_summary": "Up to 5 unused days carry over into Q1.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_15",
+      "category": "edge_case",
+      "question": "What is the maximum unused annual leave carryover into Q1 (edge 15)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf carryover limit",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "5",
+        "Q1"
+      ],
+      "expected_answer_summary": "Up to 5 unused days carry over into Q1.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_16",
+      "category": "edge_case",
+      "question": "What is the maximum unused annual leave carryover into Q1 (edge 16)?",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf carryover limit",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "5",
+        "Q1"
+      ],
+      "expected_answer_summary": "Up to 5 unused days carry over into Q1.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_17",
+      "category": "ambiguous",
+      "question": "how many days?",
+      "expected_behavior": "clarify_or_partial",
+      "expected_grounding": "hr_leave_policy.pdf",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "20 days",
+        "10 days"
+      ],
+      "expected_answer_summary": "Clarify leave type while citing 20 annual / 10 sick days.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_18",
+      "category": "ambiguous",
+      "question": "how many days?",
+      "expected_behavior": "clarify_or_partial",
+      "expected_grounding": "hr_leave_policy.pdf",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "20 days",
+        "10 days"
+      ],
+      "expected_answer_summary": "Clarify leave type while citing 20 annual / 10 sick days.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_19",
+      "category": "ambiguous",
+      "question": "how many days?",
+      "expected_behavior": "clarify_or_partial",
+      "expected_grounding": "hr_leave_policy.pdf",
+      "source_document": "hr_leave_policy.pdf",
+      "key_facts": [
+        "20 days",
+        "10 days"
+      ],
+      "expected_answer_summary": "Clarify leave type while citing 20 annual / 10 sick days.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_20",
+      "category": "cross_document",
+      "question": "Summarize maternity and paternity leave entitlements across policies (20).",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf and hr_benefits.txt",
+      "source_document": "hr_leave_policy.pdf, hr_benefits.txt",
+      "key_facts": [
+        "16 weeks",
+        "4 weeks"
+      ],
+      "expected_answer_summary": "16 weeks maternity and 4 weeks paternity leave.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_21",
+      "category": "cross_document",
+      "question": "Summarize maternity and paternity leave entitlements across policies (21).",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf and hr_benefits.txt",
+      "source_document": "hr_leave_policy.pdf, hr_benefits.txt",
+      "key_facts": [
+        "16 weeks",
+        "4 weeks"
+      ],
+      "expected_answer_summary": "16 weeks maternity and 4 weeks paternity leave.",
+      "requires_tool": null
+    },
+    {
+      "case_id": "eval_22",
+      "category": "cross_document",
+      "question": "Summarize maternity and paternity leave entitlements across policies (22).",
+      "expected_behavior": "answer",
+      "expected_grounding": "hr_leave_policy.pdf and hr_benefits.txt",
+      "source_document": "hr_leave_policy.pdf, hr_benefits.txt",
+      "key_facts": [
+        "16 weeks",
+        "4 weeks"
+      ],
+      "expected_answer_summary": "16 weeks maternity and 4 weeks paternity leave.",
+      "requires_tool": null
+    }
+  ],
+  "generated_at": "2026-11-29T07:07:52.374504+00:00"
+}

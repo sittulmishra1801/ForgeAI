@@ -1,0 +1,22 @@
+{
+  "is_groundable": true,
+  "readiness_level": "partial",
+  "evidence_coverage_score": 0.92,
+  "supported_requirements": [
+    "Annual leave",
+    "Sick leave",
+    "Parental benefits"
+  ],
+  "unsupported_requirements": [
+    "Cryptocurrency payouts"
+  ],
+  "missing_information": [
+    "No cryptocurrency compensation documentation exists."
+  ],
+  "potential_hallucination_risks": [
+    "Speculating on unstated bonus structures."
+  ],
+  "recommendations": [
+    "Enforce refusal on unsupported compensation topics."
+  ]
+}
